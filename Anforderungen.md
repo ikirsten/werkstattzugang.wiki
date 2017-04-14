@@ -13,5 +13,6 @@ Werkstattür soll von berechtigen Personen zu den Werkstattzeiten geöffnet werd
 * Die Tür soll so lange zu öffnen und schießen seien, bis die angemeldete Person sich abmeldet
 * Die Tür soll von innen jederzeit zu öffnen sein. Wenn sie von Innen geöffnet wird, obwohl niemand angemeldet oder außerhalb der Öffnungszeiten, so soll eine benachrichtung verschickt werden
 * Jeder (versuchte) Zugang soll auf dem AMS Server protokolliert werden
+* Vor Ende der Zugangszeit soll eine Warnung (visuell/akustisch) erfolgen
 
 ### Umsetzung
