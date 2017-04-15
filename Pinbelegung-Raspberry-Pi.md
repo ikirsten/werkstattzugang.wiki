@@ -5,7 +5,7 @@
 3  
 4  
 5  
-6  Display: VSS
+6  Display: VSS  
 7  
 8  
 9  
