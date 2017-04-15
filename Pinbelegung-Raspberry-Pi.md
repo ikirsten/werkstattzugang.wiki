@@ -5,7 +5,7 @@
 3  
 4  
 5  
-6  
+6  Display: VSS
 7  
 8  
 9  
@@ -28,15 +28,15 @@
 26  
 27  
 28  
-29  
+29  Display: K
 30  
 31  
 32  
-33  
-34  
-35  
-36  
-37  
-38  
-39  
-40  
+33  Display: D7
+34  Display: RW
+35  Display: D6
+36  Display: D5
+37  Display: D4
+38  Display: E
+39  Display: V0
+40  Display: RS
