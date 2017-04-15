@@ -32,11 +32,11 @@
 30  
 31  
 32  
-33  Display: D7
-34  Display: RW
-35  Display: D6
-36  Display: D5
-37  Display: D4
-38  Display: E
-39  Display: V0
-40  Display: RS
+33  Display: D7  
+34  Display: RW  
+35  Display: D6  
+36  Display: D5  
+37  Display: D4  
+38  Display: E  
+39  Display: V0  
+40  Display: RS  
