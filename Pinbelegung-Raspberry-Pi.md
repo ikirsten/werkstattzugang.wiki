@@ -18,12 +18,12 @@
 16  
 17  
 18  
-19  Shift Register (2) 74HC595: DS
+19  Shift Register (2) 74HC595: DS  
 20  
-21  Shift Register (1) 74HC595: DS
+21  Shift Register (1) 74HC595: DS  
 22  
-23  Shift Register (1+2) 74HC595: SH_CP
-24  Shift Register (1+2) 74HC595: ST_CP
+23  Shift Register (1+2) 74HC595: SH_CP  
+24  Shift Register (1+2) 74HC595: ST_CP  
 25  
 26  
 27  
