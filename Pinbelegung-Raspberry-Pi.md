@@ -6,24 +6,24 @@
 4  
 5  
 6  Display: VSS  
-7  
+7  Eingang GPIO Tuer (auf, zu)  
 8  
 9  
 10  
-11  
-12  
-13  
+11  Ausgang GPIO Register(Tür) SER
+12  Eingang GPIO Taster zum Abmelden  
+13  Ausgang GPIO Register(Tür) SCK
 14  
-15  
-16  
+15  Ausgang GPIO Register(Tür) RCK
+16  Eingang GPIO Ueberwachung Notschalter
 17  
 18  
-19  Shift Register (2) 74HC595: DS  
+19    
 20  
-21  Shift Register (1) 74HC595: DS  
+21    
 22  
-23  Shift Register (1+2) 74HC595: SH_CP  
-24  Shift Register (1+2) 74HC595: ST_CP  
+23    
+24    
 25  
 26  
 27  
