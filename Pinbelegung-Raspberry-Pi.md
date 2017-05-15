@@ -10,7 +10,7 @@
 8  
 9  
 10  
-11  Ausgang GPIO Register(Tür) SER
+11  Ausgang GPIO Register(Tür) SER  
 12  Eingang GPIO Taster zum Abmelden  
 13  Ausgang GPIO Register(Tür) SCK
 14  
